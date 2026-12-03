@@ -19,10 +19,11 @@ https://github.com/user-attachments/assets/6c52dd34-585e-4815-890b-ebb999b1b7e8
 If you use PoolBot in your research, please cite the paper.
 
 ```bibtex
-@misc{meng2026poolbot,
+@article{meng2026poolbot,
   title={{PoolBot}: A Humanoid Robot for Playing Complete Racks of Pool},
   author={Meng, Haotian and Huang, Ting and Gao, Mingju and Tang, Hao},
-  year={2026}
+  journal = {arXiv preprint arXiv:2612.01696},
+  year    = {2026}
 }
 ```
 
